@@ -56,3 +56,6 @@ Solo después de completar los 16 modelos comprometidos. Candidatos: 180 alquile
 
 ## Visión y límites de ampliación aprobados
 Objetivo a corto/medio plazo: completar íntegramente los 16 modelos comprometidos y sus ejercicios acordados, con pruebas y documentación. Los 22 candidatos futuros quedan aprobados como cartera de planificación, no autorizados para comenzar hasta orden expresa del propietario, incluso después de completar los 16. Visión final: cubrir progresivamente el ecosistema de formatos documentados de la AEAT con una biblioteca mantenible y escalable; inventariar y evaluar formatos y límites antes de ampliar, sin prometer cobertura universal no verificada. Reutilizar el ciclo documental, implementación y regresión por modelo; evitar duplicación y cambios arquitectónicos sin aprobación.
+
+## Puerta de aceptación arquitectónica
+Aplicar los principios aprobados en docs/decisions.md a cada modelo. Antes de avanzar, comprobar reutilización del núcleo, trazabilidad de esquemas, ausencia de duplicación innecesaria y regresión de modelos previos. Mantener revisión documental inicial pendiente; no iniciar código sin autorización.
