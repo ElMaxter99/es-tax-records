@@ -1,0 +1,12 @@
+# Instrucciones de trabajo
+
+Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualmente solo está aprobada la planificación; no implementar hasta autorización del propietario.
+
+- JavaScript para Node.js, independiente de frameworks. ESM y JSDoc son propuestas, no decisiones cerradas.
+- No inventar posiciones, codificaciones, formatos ni reglas fiscales. Cada esquema debe tener fuente oficial verificable y revisión humana.
+- No identificar por longitud o nombre únicamente. No resolver ambigüedad por puntuación, fecha más reciente o primer candidato.
+- Conservar exactitud de importes, ceros iniciales y procedencia; no usar Number para importes decimales arbitrarios.
+- Nunca introducir datos fiscales reales, credenciales ni datos personales en repositorio, fixtures, logs o servicios externos.
+- Trabajar por fases, con pruebas negativas y evidencia reproducible. Informar de decisiones, riesgos, cambios y resultados reales.
+- No publicar en npm, cambiar visibilidad, elegir licencia definitiva ni introducir dependencias sin aprobación.
+- No dar una fase por terminada si faltan fuentes o pruebas. No iniciar automáticamente la siguiente fase.
