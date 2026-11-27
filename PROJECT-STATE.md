@@ -47,3 +47,5 @@ Los acuerdos posteriores están registrados en docs/decisions.md; seguimiento de
 
 ## Alcance histórico aprobado
 187: ejercicios 2020 en adelante hasta el último oficialmente documentado; completar este alcance antes de otro modelo. Cinco tareas documentales pendientes en PLANS.md. Sin código autorizado.
+
+Ampliación aprobada: tras completar 187, continuar con los 15 modelos de PLANS.md. Pendiente preparar y ejecutar sus tareas; sin código autorizado.
