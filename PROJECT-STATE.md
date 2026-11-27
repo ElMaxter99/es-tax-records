@@ -18,3 +18,6 @@ Revisar la planificación con el propietario y registrar las decisiones aprobada
 
 ## Continuidad
 Consultar DEVELOPMENT-LOG.md y el historial Git; actualizar este archivo al cerrar cada sesión con cambios materiales. Distinguir hechos verificados, propuestas, decisiones aprobadas y bloqueos.
+
+## Decisión aprobada en la revisión
+Extensibilidad pragmática: motor agnóstico por posiciones, esquemas separados, alcance inicial financiero; evitar abstracciones especulativas. Secuencia inicial 187, 189, 198. Véase docs/decisions.md. Sigue pendiente la auditoría y autorización de código.
