@@ -12,9 +12,9 @@ No existe implementación ni paquete npm publicado. No usar con datos de producc
 - [Catálogo de modelos](docs/models/README.md)
 - [API propuesta](docs/api.md)
 - [Pruebas y seguridad](docs/testing.md)
-- [Decisiones pendientes](docs/decisions.md)
+- [Registro de decisiones](docs/decisions.md)
 - [Plan de ejecución](PLANS.md)
-- [Instrucciones para Codex](AGENTS.md)
+- [Instrucciones para agentes de IA](AGENTS.md)
 - [Contribuciones](CONTRIBUTING.md)
 
 Principio fundamental: ante incertidumbre, fallar explícitamente; nunca interpretar silenciosamente un registro bajo un esquema incorrecto.
