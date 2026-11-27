@@ -14,3 +14,6 @@ El propietario aprueba diseñar para extender e implementar solo necesidades rea
 
 ## 2026-11-27 — Revisión de detección y errores
 El propietario aprueba autodetección y modelo explícito, así como informar qué líneas no se procesaron y recuperar las válidas. Se actualizan decisiones, instrucciones y estado. Solo documentación; sin pruebas de código. Pendiente definir errores globales y contrato de salida.
+
+## 2026-11-27 — Investigación de variantes de entrada
+Priorizar antes de cerrar detector y catálogo: mapear formatos oficiales por ejercicio/revisión y posibles variantes por entidad (Inversis, Allfunds, Renta 4, letras referidas por el propietario). Distinguir formato de presentación AEAT de intercambio privado; no asumir equivalencia ni existencia de variantes sin evidencia. Buscar únicamente fuentes públicas o autorizadas, registrar procedencia y condiciones de reutilización; no usar datos reales ni documentación confidencial. No implementar adaptadores hasta verificar especificaciones. Aprobada la investigación, no una arquitectura concreta. Cambio documental, sin pruebas de código.
