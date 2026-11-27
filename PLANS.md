@@ -44,3 +44,6 @@ Estas cinco tareas son una base reutilizable para futuros modelos, adaptada a su
 
 ## Ampliación inmediata tras completar el 187 — aprobada
 Los siguientes 15 modelos forman parte del plan de desarrollo, no de una aspiración a largo plazo. Tras completar y verificar el 187 (2020 en adelante), continuar con 189, 198, 193, 194, 192, 196, 188, 181, 171, 170, 174, 195, 199, 172 y 173. Orden inicial propuesto según afinidad financiera; revisar dependencias y disponibilidad de fuentes sin excluir modelos unilateralmente. Para cada modelo repetir D1 auditoría oficial, D2 esquemas, D3 contrato JSON, D4 diagnósticos y D5 casos sintéticos; después implementar, integrar y ejecutar regresiones cuando esté autorizado. Determinar ejercicios aplicables y formato oficial individualmente; no asumir compatibilidad ni existencia de diseños históricos. Validar reutilización del núcleo con el segundo modelo antes de ampliar sucesivamente. No implica autorización de código en la fase documental actual.
+
+## Alcance temporal común aprobado
+Los 16 modelos abarcarán desde el ejercicio 2020 (o su primer ejercicio aplicable si es posterior) hasta el último ejercicio con especificación oficial disponible. Verificar individualmente vigencia, revisiones y posibles sustituciones; no inventar ejercicios ni formatos. Este alcance prevalece sobre cualquier propuesta temporal anterior.
