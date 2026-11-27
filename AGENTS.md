@@ -2,7 +2,7 @@
 
 Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualmente solo está aprobada la planificación; no implementar hasta autorización del propietario.
 
-- JavaScript para Node.js, independiente de frameworks. ESM y JSDoc son propuestas, no decisiones cerradas.
+- TypeScript compilado a JavaScript para Node.js, independiente de frameworks. ESM es una propuesta; la estrategia de documentación de tipos queda pendiente., no decisiones cerradas.
 - No inventar posiciones, codificaciones, formatos ni reglas fiscales. Cada esquema debe tener fuente oficial verificable y revisión humana.
 - No identificar por longitud o nombre únicamente. No resolver ambigüedad por puntuación, fecha más reciente o primer candidato.
 - Conservar exactitud de importes, ceros iniciales y procedencia; no usar Number para importes decimales arbitrarios.
@@ -28,3 +28,7 @@ El propietario aprueba permitir que consumidores carguen definiciones propias si
 
 ## 2026-11-27 — Política de errores (decisión aprobada)
 Modo estricto por defecto: cualquier registro inválido invalida el fichero completo; no entregar registros como resultado válido, sí diagnósticos. Modo tolerante únicamente por activación explícita: devolver registros válidos y rechazados identificados con diagnósticos y estado parcial inequívoco. En ambos modos, formato desconocido o ambiguo y errores globales impiden procesar. Esta decisión concreta la recuperación parcial aprobada anteriormente. Contrato API pendiente; solo documentación, sin implementación.
+
+
+## 2026-11-27 — Lenguaje y precisión fiscal (decisión aprobada)
+Primera versión en TypeScript, compilada a JavaScript para Node.js, sin dependencia de Express ni otros frameworks. Núcleo independiente, esquemas declarativos independientes del lenguaje y contrato compatible con JSON. Exactitud decimal obligatoria: representar importes, participaciones, valores liquidativos y porcentajes mediante cadenas decimales exactas en la API, respetando escala y signo del esquema; no usar coma flotante ni redondeos silenciosos para estos valores. Si se requieren operaciones, usar aritmética exacta (por ejemplo, enteros de precisión arbitraria con escala explícita). Pruebas específicas de precisión obligatorias. Rust se aplaza: su coste de compilación, distribución y mantenimiento no se justifica con Node/Express como único entorno de uso manual actual. Reevaluar ante demanda real o límites medidos; una CLI interoperable es una posibilidad futura, no compromiso. No autoriza implementación ni publicación.
