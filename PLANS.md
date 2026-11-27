@@ -47,3 +47,6 @@ Los siguientes 15 modelos forman parte del plan de desarrollo, no de una aspirac
 
 ## Alcance temporal común aprobado
 Los 16 modelos abarcarán desde el ejercicio 2020 (o su primer ejercicio aplicable si es posterior) hasta el último ejercicio con especificación oficial disponible. Verificar individualmente vigencia, revisiones y posibles sustituciones; no inventar ejercicios ni formatos. Este alcance prevalece sobre cualquier propuesta temporal anterior.
+
+## Autonomía de ejecución aprobada
+Una vez autorizada la implementación, avanzar sucesivamente por los 16 modelos aprobados sin pedir autorización por modelo, tras superar pruebas, actualizar documentación y resolver dudas fiscales del anterior. Detenerse ante ambigüedad fiscal, cambio de arquitectura o impedimento para cumplir requisitos. Mantener las restricciones de privacidad, publicación y alcance ya aprobadas.
