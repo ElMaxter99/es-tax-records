@@ -45,3 +45,6 @@ El propietario aprueba los 15 modelos adicionales como continuación inmediata d
 
 ## 2026-11-27 — Consolidación de acuerdos de planificación
 Registrados principios de arquitectura incremental, alcance de 16 modelos, límite histórico común, autonomía condicionada y cartera futura de 22 modelos no autorizados. Actualizados documentos de decisiones, plan, instrucciones y estado. Solo cambios documentales; sin pruebas ejecutadas ni revisión integral certificada.
+
+## 2026-11-27 — Aceptación global
+Registrados criterios de alcance, calidad y operatividad aprobados en PLANS.md y referencias en decisiones y estado. Cambio documental únicamente; sin pruebas ejecutadas.
