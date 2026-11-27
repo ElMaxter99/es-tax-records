@@ -8,3 +8,6 @@
 
 ## Formato de nuevas entradas
 Fecha, objetivo, decisiones (estado y motivo), archivos modificados, fuentes y verificaciones, pruebas realmente ejecutadas, bloqueos y siguiente paso. Referenciar commits e issues cuando existan. No registrar conversaciones completas, secretos ni datos fiscales reales. Conservar entradas anteriores; corregir mediante nuevas entradas. Registrar decisiones arquitectónicas en el documento de decisiones existente, con alternativas, consecuencias y estado (propuesta/aprobada/sustituida).
+
+## 2026-11-27 — Revisión de alcance y sobreingeniería
+El propietario aprueba diseñar para extender e implementar solo necesidades reales (KISS/YAGNI). Se registra en docs/decisions.md, AGENTS.md y PROJECT-STATE.md. No se modifica código ni se ejecutan pruebas; cambio exclusivamente documental. Próximo paso: continuar revisión de requisitos y arquitectura con el propietario.
