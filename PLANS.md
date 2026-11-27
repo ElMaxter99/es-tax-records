@@ -92,3 +92,6 @@ GitHub Actions para comprobación de tipos, compilación, pruebas unitarias, int
 
 ## Auditorías de seguridad obligatorias aprobadas
 Antes de hacer público el repositorio, auditar archivos e historial accesible, credenciales, datos fiscales/personales y derechos de redistribución; resolver hallazgos antes de apertura. Antes de aceptar la biblioteca, auditar seguridad de entradas, consumo de recursos, dependencias, privacidad, logs y comunicaciones externas; documentar evidencia y resolver hallazgos bloqueantes. Ambas auditorías pendientes; no cambiar visibilidad ni publicar por este acuerdo.
+
+## Licencia aprobada
+MIT para el código original de la biblioteca. Preparar LICENSE y metadatos SPDX MIT con titular y año verificados; respetar por separado licencias de dependencias y condiciones de reutilización de fuentes oficiales, sin relicenciar material de terceros. La decisión de licencia no autoriza cambiar visibilidad ni publicar en npm. Pendiente materializar y verificar los archivos de licencia durante la preparación de distribución.
