@@ -39,3 +39,6 @@ Registrados en docs/decisions.md los acuerdos sobre detalle normal/debug, lectur
 
 ## 2026-11-27 — Alcance histórico y preparación del 187
 Aprobado alcance desde 2020, completar 187 antes de ampliar, conservar fuentes cuando esté permitido y cinco tareas documentales en PLANS.md (auditoría, esquemas, contrato JSON, diagnósticos y casos sintéticos). Actualizados PLANS.md, docs/decisions.md, PROJECT-STATE.md y este diario. No se ejecutaron las tareas ni pruebas; solo planificación.
+
+## 2026-11-27 — Ampliación del catálogo
+El propietario aprueba los 15 modelos adicionales como continuación inmediata del 187. Registrado en PLANS.md, docs/decisions.md y PROJECT-STATE.md. Solo documentación; sin pruebas ni auditoría de formatos adicionales.
