@@ -6,7 +6,7 @@ Actualizado: 2026-11-27.
 - Proyecto privado, orientado a futura distribución abierta en npm.
 - TypeScript/Node.js independiente de frameworks. Solo planificación autorizada; no implementar ni publicar.
 - Prioridad: detección inequívoca, esquemas versionados, exactitud fiscal y datos sintéticos.
-- Modelo 187 como primer candidato; 189 y 198 después. Especificaciones aún pendientes de auditoría campo a campo.
+- Modelo 187 como primer formato aprobado; segundo formato documentado por elegir. Especificaciones aún pendientes de auditoría campo a campo.
 
 ## Pendientes
 - Auditar fuentes oficiales, revisiones, formatos y codificaciones.
@@ -14,13 +14,13 @@ Actualizado: 2026-11-27.
 - Resolver decisiones técnicas propuestas en la documentación antes de implementar.
 
 ## Próxima acción
-Revisar la planificación con el propietario y registrar las decisiones aprobadas. No iniciar código sin autorización.
+Ejecutar y verificar las cinco tareas de revisión documental de PLANS.md; después investigar el 187 y planificar implementación. No iniciar código sin autorización.
 
 ## Continuidad
 Consultar DEVELOPMENT-LOG.md y el historial Git; actualizar este archivo al cerrar cada sesión con cambios materiales. Distinguir hechos verificados, propuestas, decisiones aprobadas y bloqueos.
 
 ## Decisión aprobada en la revisión
-Extensibilidad pragmática: motor agnóstico por posiciones, esquemas separados, alcance inicial financiero; evitar abstracciones especulativas. Secuencia inicial 187, 189, 198. Véase docs/decisions.md. Sigue pendiente la auditoría y autorización de código.
+Extensibilidad pragmática: motor agnóstico por posiciones, esquemas separados, alcance inicial financiero; evitar abstracciones especulativas. Secuencia vigente: 187 y después un segundo formato documentado. Véase docs/decisions.md. Sigue pendiente la auditoría y autorización de código.
 
 ## Identificación y resultados parciales
 Aprobados: autodetección o modelo explícito, verificación de compatibilidad, recuperación de registros válidos y diagnóstico por línea rechazada. Pendiente concretar API y tratamiento de errores globales. Sin autorización de implementación.
@@ -41,3 +41,6 @@ Primera versión en TypeScript, compilada a JavaScript para Node.js, sin depende
 
 ## 2026-11-27 — Privacidad y trazabilidad (decisiones aprobadas)
 Procesamiento íntegramente local al entorno de ejecución, sin comunicaciones externas, telemetría ni persistencia automática de entradas o resultados. No incluir valores fiscales sensibles en logs ni diagnósticos. El consumidor controla el uso y almacenamiento posterior de los resultados. Conservar el texto original de cada campo y proporcionar su interpretación normalizada solo cuando el esquema sea inequívoco y la validación correspondiente sea correcta; no adivinar ni corregir silenciosamente. Respetar el modo estricto y el tolerante explícito; la forma exacta de la doble representación queda pendiente. La conservación del original en el resultado no implica persistencia ni exposición en diagnósticos. Solo documentación, sin implementación ni pruebas ejecutadas.
+
+## Estado vigente de acuerdos
+Los acuerdos posteriores están registrados en docs/decisions.md; seguimiento de tareas en PLANS.md. Revisión documental autorizada, todavía no certificada como completa. Sin autorización de código ni publicación.
