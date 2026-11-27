@@ -36,3 +36,6 @@ Actualizados docs/decisions.md, AGENTS.md, docs/api.md, docs/testing.md, PROJECT
 
 ## 2026-11-27 — Consolidación de acuerdos posteriores
 Registrados en docs/decisions.md los acuerdos sobre detalle normal/debug, lectura progresiva, tres niveles de validación, detección, revisiones, pruebas, alcance 187 y autonomía neutral de agentes. PLANS.md contiene las cinco tareas aprobadas de revisión documental; AGENTS.md, PROJECT-STATE.md y README.md reflejan la orientación vigente. Revisión integral de documentos detallados y verificación independiente aún pendientes. Solo documentación; no se ejecutaron pruebas de código ni se autorizó implementación.
+
+## 2026-11-27 — Alcance histórico y preparación del 187
+Aprobado alcance desde 2020, completar 187 antes de ampliar, conservar fuentes cuando esté permitido y cinco tareas documentales en PLANS.md (auditoría, esquemas, contrato JSON, diagnósticos y casos sintéticos). Actualizados PLANS.md, docs/decisions.md, PROJECT-STATE.md y este diario. No se ejecutaron las tareas ni pruebas; solo planificación.
