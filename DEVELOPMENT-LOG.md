@@ -48,3 +48,8 @@ Registrados principios de arquitectura incremental, alcance de 16 modelos, lími
 
 ## 2026-11-27 — Aceptación global
 Registrados criterios de alcance, calidad y operatividad aprobados en PLANS.md y referencias en decisiones y estado. Cambio documental únicamente; sin pruebas ejecutadas.
+
+
+## Arranque de desarrollo por el propietario
+La orden expresa del propietario en una nueva sesión («empieza», «empieza a programar» o equivalente, referida a este plan) activa la ejecución de los 16 modelos aprobados. No hace falta otra confirmación general. Primero completar las cinco tareas de revisión documental de PLANS.md, incluida verificación independiente; después D1–D5 del 187, implementación y pruebas, y continuar por el orden aprobado. Las prohibiciones históricas de código corresponden a la etapa anterior a esa orden. Los acuerdos posteriores aprobados en docs/decisions.md prevalecen sobre propuestas antiguas; resolver contradicciones documentales inequívocas sin consultar, y consultar solo conflictos reales no resueltos. Mantener estado y diario, evidencias y commits. No publicar npm, cambiar visibilidad, añadir dependencias sin aprobación ni iniciar los 22 candidatos o automatización futura. Auditoría previa a apertura pública pendiente; no afirmar que es segura hasta verificarla.
+Preparación de distribución: verificar titular y año de copyright antes de crear LICENSE MIT; no inventarlos. Preparar metadatos SPDX MIT, ESM, tipos, engines, contenido mínimo y paquete local; comprobar nombre npm, instalación desde tarball y ejemplo Express. No publicar. Las decisiones técnicas menores de empaquetado quedan delegadas dentro de los acuerdos.
