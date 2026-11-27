@@ -18,3 +18,5 @@ Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualment
 - Al cerrar una sesión con cambios materiales, actualizar PROJECT-STATE.md y añadir una entrada a DEVELOPMENT-LOG.md en el mismo conjunto de cambios; actualizar también documentación afectada. Indicar pruebas ejecutadas o no ejecutadas y bloqueos.
 - Mantener AGENTS.md como fuente común; CLAUDE.md es solo un puente. Si otro agente necesita un archivo propio, debe remitir aquí sin duplicar reglas.
 - No depender de memoria privada ni de chats anteriores. No almacenar datos sensibles ni transcripciones completas. Si hay conflicto entre documentos, señalarlo y solicitar resolución antes de actuar.
+
+- Aplicar la decisión aprobada de extensibilidad pragmática en docs/decisions.md: KISS/YAGNI, núcleo agnóstico y esquemas separados; no introducir plugins, DSL ni soporte especulativo. Justificar abstracciones con necesidades reales.
