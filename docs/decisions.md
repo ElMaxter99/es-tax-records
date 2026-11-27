@@ -13,3 +13,6 @@ Contexto: varios modelos y ejercicios, futura contribución abierta. Alternativa
 
 ## 2026-11-27 — Identificación y resultados parciales (aprobada)
 Admitir autodetección y selección explícita del modelo; validar compatibilidad en ambos casos y no adivinar ante ambigüedad. Permitir recuperar registros válidos e identificar cada registro no procesado con número de línea y diagnóstico; informar totales de procesados y rechazados. Un resultado parcial nunca equivale a éxito completo ni a declaración fiscal válida. Pendiente definir API, modo estricto, errores globales y límites de diagnóstico. No autoriza código.
+
+## 2026-11-27 — Investigación de variantes de entrada
+Priorizar antes de cerrar detector y catálogo: mapear formatos oficiales por ejercicio/revisión y posibles variantes por entidad (Inversis, Allfunds, Renta 4, letras referidas por el propietario). Distinguir formato de presentación AEAT de intercambio privado; no asumir equivalencia ni existencia de variantes sin evidencia. Buscar únicamente fuentes públicas o autorizadas, registrar procedencia y condiciones de reutilización; no usar datos reales ni documentación confidencial. No implementar adaptadores hasta verificar especificaciones. Aprobada la investigación, no una arquitectura concreta. Cambio documental, sin pruebas de código.
