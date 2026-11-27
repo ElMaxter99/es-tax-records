@@ -9,13 +9,13 @@ Estado: diseño inicial; ninguna fase de implementación iniciada.
 | 2 | Detección y resolución de versiones | Fixtures con/sin cabecera, esquemas incompatibles, desconocidos y colisiones producen resultados esperados |
 | 3 | Lector genérico y validación estructural | Lectura exacta, errores localizados, límites y codificación comprobados |
 | 4 | Generador sintético y validación semántica | Casos válidos y mutaciones reproducibles; comprobaciones entre registros solo cuando documentadas |
-| 5 | Incorporar 189 y 198 | Mismo núcleo; diferencias expresadas en esquemas o extensiones justificadas |
+| 5 | Incorporar un segundo formato documentado | Mismo núcleo; diferencias expresadas en esquemas o extensiones justificadas |
 | 6 | API pública, documentación de uso y rendimiento | Pruebas de integración Node, streaming, tipos y compatibilidad |
 | 7 | Preparación OSS | Auditoría de datos, licencias, dependencias, nombre npm y paquete local; publicación requiere aprobación expresa |
 
-Por fase: leer contexto, proponer cambios y alcance, obtener aprobación, implementar, probar, registrar evidencia, revisar diff y detenerse. No dar por verificada una prueba no ejecutada.
+Por fase: respetar alcance autorizado, implementar solo tras autorización, probar, registrar evidencia y revisar diff; consultar cambios de alcance o decisiones fiscales ambiguas. No dar por verificada una prueba no ejecutada.
 
-## Primer encargo para Codex
+## Encargo anterior (sustituido por la revisión documental inicial)
 Realiza un análisis de solo lectura de este repo. Revisa las fuentes de docs/sources, confirma formatos y revisiones del 187, comprueba posibles paquetes existentes y propone decisiones para fase 0. No escribas código ni publiques nada.
 
 ## 2026-11-27 — Investigación de variantes de entrada
@@ -24,3 +24,11 @@ Priorizar antes de cerrar detector y catálogo: mapear formatos oficiales por ej
 
 ## 2026-11-27 — Lenguaje y precisión fiscal (decisión aprobada)
 Primera versión en TypeScript, compilada a JavaScript para Node.js, sin dependencia de Express ni otros frameworks. Núcleo independiente, esquemas declarativos independientes del lenguaje y contrato compatible con JSON. Exactitud decimal obligatoria: representar importes, participaciones, valores liquidativos y porcentajes mediante cadenas decimales exactas en la API, respetando escala y signo del esquema; no usar coma flotante ni redondeos silenciosos para estos valores. Si se requieren operaciones, usar aritmética exacta (por ejemplo, enteros de precisión arbitraria con escala explícita). Pruebas específicas de precisión obligatorias. Rust se aplaza: su coste de compilación, distribución y mantenimiento no se justifica con Node/Express como único entorno de uso manual actual. Reevaluar ante demanda real o límites medidos; una CLI interoperable es una posibilidad futura, no compromiso. No autoriza implementación ni publicación.
+
+## Revisión documental inicial aprobada — seguimiento único
+- [ ] Inventario: tabla mínima de documento, propósito, decisiones y solapes; permite localizar información sin abrir todos los archivos.
+- [ ] Consolidación: comprobar todas las decisiones aprobadas contra docs/decisions.md; cada una tiene referencia principal y ninguna queda solo en chat.
+- [ ] Coherencia: eliminar contradicciones conocidas, duplicidades y requisitos obsoletos sin perder acuerdos; enlaces a referencias principales.
+- [ ] AGENTS.md: cualquier agente entiende autonomía, límites, prohibiciones y cuándo consultar; sin contradicciones.
+- [ ] Verificación final: revisión independiente usando solo el repositorio; describir alcance, restricciones, valores por defecto y estado correctamente.
+Registrar aquí tareas terminadas, pendientes, bloqueadas y evidencia real de pruebas. Las cinco tareas están aprobadas, no certificadas como completadas. Después, investigar el 187 y preparar tareas de implementación con criterios verificables. No escribir código todavía.
