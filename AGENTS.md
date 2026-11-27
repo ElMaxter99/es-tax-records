@@ -22,3 +22,6 @@ Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualment
 - Aplicar la decisión aprobada de extensibilidad pragmática en docs/decisions.md: KISS/YAGNI, núcleo agnóstico y esquemas separados; no introducir plugins, DSL ni soporte especulativo. Justificar abstracciones con necesidades reales.
 
 - Respetar la decisión de identificación explícita o automática y resultados parciales trazables (docs/decisions.md). Nunca ocultar registros rechazados ni presentar resultados parciales como completos.
+
+## 2026-11-27 — Esquemas externos (decisión aprobada)
+El propietario aprueba permitir que consumidores carguen definiciones propias sin modificar el motor ni esperar una publicación npm. Validar estructuralmente antes de usar, distinguir origen externo de catálogo oficial verificado y no resolver colisiones o ambigüedades silenciosamente. No implica certificar exactitud fiscal de esquemas externos. Mantener solución sencilla; contrato y mecanismo concretos pendientes. Solo documentación; no autoriza código ni publicación.
