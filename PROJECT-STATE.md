@@ -44,3 +44,6 @@ Procesamiento íntegramente local al entorno de ejecución, sin comunicaciones e
 
 ## Estado vigente de acuerdos
 Los acuerdos posteriores están registrados en docs/decisions.md; seguimiento de tareas en PLANS.md. Revisión documental autorizada, todavía no certificada como completa. Sin autorización de código ni publicación.
+
+## Alcance histórico aprobado
+187: ejercicios 2020 en adelante hasta el último oficialmente documentado; completar este alcance antes de otro modelo. Cinco tareas documentales pendientes en PLANS.md. Sin código autorizado.
