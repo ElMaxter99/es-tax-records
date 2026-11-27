@@ -52,3 +52,5 @@ Ampliación aprobada: tras completar 187, continuar con los 15 modelos de PLANS.
 
 ## Visión y límites de ampliación aprobados
 Objetivo a corto/medio plazo: completar íntegramente los 16 modelos comprometidos y sus ejercicios acordados, con pruebas y documentación. Los 22 candidatos futuros quedan aprobados como cartera de planificación, no autorizados para comenzar hasta orden expresa del propietario, incluso después de completar los 16. Visión final: cubrir progresivamente el ecosistema de formatos documentados de la AEAT con una biblioteca mantenible y escalable; inventariar y evaluar formatos y límites antes de ampliar, sin prometer cobertura universal no verificada. Reutilizar el ciclo documental, implementación y regresión por modelo; evitar duplicación y cambios arquitectónicos sin aprobación.
+
+Principios arquitectónicos incrementales aprobados y registrados en docs/decisions.md. Pendiente revisión documental de coherencia, auditoría oficial y preparación de esquemas; no hay implementación autorizada por estos acuerdos.
