@@ -1,0 +1,9 @@
+# Pruebas, privacidad y seguridad
+
+Pruebas negativas prioritarias: dos esquemas de igual longitud, discriminadores contradictorios, versión desconocida, dos revisiones indistinguibles, mezcla de ejercicios/modelos, cabecera ausente, truncamiento, línea extra, BOM, CRLF/LF, ausencia de salto final, caracteres no representables, campo inválido, importes extremos, ceros iniciales, signo, totales discrepantes y entrada enorme.
+
+Fixtures exclusivamente sintéticos, semilla reproducible, manifiesto de esquema y esperado. Incluir casos independientes construidos a partir del documento oficial para evitar que generador y parser compartan el mismo error. No utilizar identificadores reales; los identificadores formalmente válidos sintéticos pueden coincidir accidentalmente y no deben transmitirse.
+
+Pruebas unitarias de campos y esquema, integración de archivo, regresión por revisión, propiedades y fuzzing acotado, streaming y consumo de memoria. Verificar que errores no contienen PII. Validar límites de bytes, registros y longitud; para XML futuro deshabilitar entidades externas y limitar expansión. Prohibir red por defecto y persistencia de entradas.
+
+No se han ejecutado pruebas: no hay implementación. Objetivos cuantitativos de rendimiento y cobertura pendientes de acordar con benchmarks representativos.
