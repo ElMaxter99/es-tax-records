@@ -65,3 +65,6 @@ Aplicar los principios aprobados en docs/decisions.md a cada modelo. Antes de av
 - [ ] Calidad: precisión decimal exacta, pruebas de regresión completas y satisfactorias para el alcance, documentación coherente y evidencia de ejecución; no declarar cobertura no verificada.
 - [ ] Operatividad: modo estricto por defecto, tolerante opcional, contrato JSON estable, procesamiento local y ausencia de datos sensibles en salidas automáticas (logs, telemetría y diagnósticos no solicitados); respetar el detalle debug explícito y las reglas de privacidad aprobadas.
 La aceptación global exige cumplir los tres bloques; los 22 candidatos futuros quedan excluidos. No equivale a autorización de implementación o publicación.
+
+## Rendimiento provisional aprobado
+Lectura progresiva, sin cargar el fichero completo ni mantener copias innecesarias. Objetivo: memoria auxiliar del lector aproximadamente constante respecto al número de registros, con excepciones justificadas para validaciones globales; la API inicial devuelve resultados completos, cuya memoria sí crece con los registros y diagnósticos acumulados. Medir ambas magnitudes por separado con fixtures sintéticos crecientes, además de tiempo y bloqueo del event loop. No fijar umbrales numéricos hasta disponer de mediciones y volúmenes representativos. Pendiente de implementación y verificación.
