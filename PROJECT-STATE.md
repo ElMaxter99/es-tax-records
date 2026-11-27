@@ -4,7 +4,7 @@ Actualizado: 2026-11-27.
 
 ## Estado confirmado
 - Proyecto privado, orientado a futura distribución abierta en npm.
-- JavaScript/Node.js independiente de frameworks. Solo planificación autorizada; no implementar ni publicar.
+- TypeScript/Node.js independiente de frameworks. Solo planificación autorizada; no implementar ni publicar.
 - Prioridad: detección inequívoca, esquemas versionados, exactitud fiscal y datos sintéticos.
 - Modelo 187 como primer candidato; 189 y 198 después. Especificaciones aún pendientes de auditoría campo a campo.
 
@@ -33,3 +33,7 @@ El propietario aprueba permitir que consumidores carguen definiciones propias si
 
 ## 2026-11-27 — Política de errores (decisión aprobada)
 Modo estricto por defecto: cualquier registro inválido invalida el fichero completo; no entregar registros como resultado válido, sí diagnósticos. Modo tolerante únicamente por activación explícita: devolver registros válidos y rechazados identificados con diagnósticos y estado parcial inequívoco. En ambos modos, formato desconocido o ambiguo y errores globales impiden procesar. Esta decisión concreta la recuperación parcial aprobada anteriormente. Contrato API pendiente; solo documentación, sin implementación.
+
+
+## 2026-11-27 — Lenguaje y precisión fiscal (decisión aprobada)
+Primera versión en TypeScript, compilada a JavaScript para Node.js, sin dependencia de Express ni otros frameworks. Núcleo independiente, esquemas declarativos independientes del lenguaje y contrato compatible con JSON. Exactitud decimal obligatoria: representar importes, participaciones, valores liquidativos y porcentajes mediante cadenas decimales exactas en la API, respetando escala y signo del esquema; no usar coma flotante ni redondeos silenciosos para estos valores. Si se requieren operaciones, usar aritmética exacta (por ejemplo, enteros de precisión arbitraria con escala explícita). Pruebas específicas de precisión obligatorias. Rust se aplaza: su coste de compilación, distribución y mantenimiento no se justifica con Node/Express como único entorno de uso manual actual. Reevaluar ante demanda real o límites medidos; una CLI interoperable es una posibilidad futura, no compromiso. No autoriza implementación ni publicación.
