@@ -42,3 +42,6 @@ Leer [decisiones aprobadas](docs/decisions.md) y [plan único](PLANS.md). Estas 
 
 ## Autonomía de ejecución aprobada
 Una vez autorizada la implementación, avanzar sucesivamente por los 16 modelos aprobados sin pedir autorización por modelo, tras superar pruebas, actualizar documentación y resolver dudas fiscales del anterior. Detenerse ante ambigüedad fiscal, cambio de arquitectura o impedimento para cumplir requisitos. Mantener las restricciones de privacidad, publicación y alcance ya aprobadas.
+
+## Diseño incremental
+Aplicar los principios arquitectónicos aprobados en docs/decisions.md: núcleo independiente, esquemas declarativos versionados, lectores por formato, validaciones reutilizables y regresión obligatoria. No anticipar infraestructura ni iniciar los 22 candidatos futuros sin autorización expresa.
