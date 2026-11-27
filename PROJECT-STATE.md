@@ -24,3 +24,6 @@ Extensibilidad pragmática: motor agnóstico por posiciones, esquemas separados,
 
 ## Identificación y resultados parciales
 Aprobados: autodetección o modelo explícito, verificación de compatibilidad, recuperación de registros válidos y diagnóstico por línea rechazada. Pendiente concretar API y tratamiento de errores globales. Sin autorización de implementación.
+
+## 2026-11-27 — Investigación de variantes de entrada
+Priorizar antes de cerrar detector y catálogo: mapear formatos oficiales por ejercicio/revisión y posibles variantes por entidad (Inversis, Allfunds, Renta 4, letras referidas por el propietario). Distinguir formato de presentación AEAT de intercambio privado; no asumir equivalencia ni existencia de variantes sin evidencia. Buscar únicamente fuentes públicas o autorizadas, registrar procedencia y condiciones de reutilización; no usar datos reales ni documentación confidencial. No implementar adaptadores hasta verificar especificaciones. Aprobada la investigación, no una arquitectura concreta. Cambio documental, sin pruebas de código.
