@@ -59,3 +59,9 @@ Objetivo a corto/medio plazo: completar íntegramente los 16 modelos comprometid
 
 ## Puerta de aceptación arquitectónica
 Aplicar los principios aprobados en docs/decisions.md a cada modelo. Antes de avanzar, comprobar reutilización del núcleo, trazabilidad de esquemas, ausencia de duplicación innecesaria y regresión de modelos previos. Mantener revisión documental inicial pendiente; no iniciar código sin autorización.
+
+## Criterios globales de aceptación aprobados
+- [ ] Alcance: los 16 modelos comprometidos y todos sus ejercicios aplicables desde 2020 hasta el último oficialmente documentado, con matriz de cobertura explícita, fuentes y esquemas trazables.
+- [ ] Calidad: precisión decimal exacta, pruebas de regresión completas y satisfactorias para el alcance, documentación coherente y evidencia de ejecución; no declarar cobertura no verificada.
+- [ ] Operatividad: modo estricto por defecto, tolerante opcional, contrato JSON estable, procesamiento local y ausencia de datos sensibles en salidas automáticas (logs, telemetría y diagnósticos no solicitados); respetar el detalle debug explícito y las reglas de privacidad aprobadas.
+La aceptación global exige cumplir los tres bloques; los 22 candidatos futuros quedan excluidos. No equivale a autorización de implementación o publicación.
