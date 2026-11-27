@@ -48,3 +48,6 @@ Soportar desde ejercicio 2020 hasta el más reciente oficialmente documentado; i
 
 ## 2026-11-27 — Ampliación aprobada
 Los 15 modelos adicionales enumerados en PLANS.md se desarrollarán inmediatamente después de completar el 187, no como objetivo remoto. Alcance total: 16 modelos. Aplicar las cinco tareas documentales por modelo y verificar fuentes y ejercicios. Sin autorización de código todavía.
+
+## Alcance temporal común aprobado
+Los 16 modelos abarcarán desde el ejercicio 2020 (o su primer ejercicio aplicable si es posterior) hasta el último ejercicio con especificación oficial disponible. Verificar individualmente vigencia, revisiones y posibles sustituciones; no inventar ejercicios ni formatos. Este alcance prevalece sobre cualquier propuesta temporal anterior.
