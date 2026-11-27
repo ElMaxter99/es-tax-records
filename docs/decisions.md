@@ -60,3 +60,6 @@ Objetivo a corto/medio plazo: completar íntegramente los 16 modelos comprometid
 
 ## Principios generales de arquitectura aprobados (2026-11-27)
 Núcleo común independiente de modelos fiscales; esquemas declarativos versionados por ejercicio o revisión cuando corresponda; lectores reutilizables por formato (longitud fija, XML u otros cuando sean necesarios y estén autorizados); validaciones específicas por modelo sin duplicar reglas comunes; regresión obligatoria antes de avanzar al siguiente modelo. Diseñar incrementalmente, sin construir infraestructura anticipada para los 38 modelos ni imponer estructura técnica concreta. Preservar extensibilidad, exactitud decimal y privacidad. Los cambios arquitectónicos materiales requieren consulta. Alcance comprometido: 16 modelos desde 2020 o primer ejercicio aplicable; 22 candidatos futuros no autorizados para ejecución. Las tareas documentales y la revisión de coherencia siguen pendientes; no se autoriza código por este acuerdo.
+
+## Aceptación global aprobada
+Los tres bloques de aceptación de PLANS.md (alcance, calidad y operatividad) son obligatorios para declarar completa la biblioteca en su alcance comprometido. No incluyen los 22 candidatos futuros.
