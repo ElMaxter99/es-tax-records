@@ -42,3 +42,6 @@ Aprobado alcance desde 2020, completar 187 antes de ampliar, conservar fuentes c
 
 ## 2026-11-27 — Ampliación del catálogo
 El propietario aprueba los 15 modelos adicionales como continuación inmediata del 187. Registrado en PLANS.md, docs/decisions.md y PROJECT-STATE.md. Solo documentación; sin pruebas ni auditoría de formatos adicionales.
+
+## 2026-11-27 — Consolidación de acuerdos de planificación
+Registrados principios de arquitectura incremental, alcance de 16 modelos, límite histórico común, autonomía condicionada y cartera futura de 22 modelos no autorizados. Actualizados documentos de decisiones, plan, instrucciones y estado. Solo cambios documentales; sin pruebas ejecutadas ni revisión integral certificada.
