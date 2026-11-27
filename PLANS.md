@@ -17,3 +17,6 @@ Por fase: leer contexto, proponer cambios y alcance, obtener aprobación, implem
 
 ## Primer encargo para Codex
 Realiza un análisis de solo lectura de este repo. Revisa las fuentes de docs/sources, confirma formatos y revisiones del 187, comprueba posibles paquetes existentes y propone decisiones para fase 0. No escribas código ni publiques nada.
+
+## 2026-11-27 — Investigación de variantes de entrada
+Priorizar antes de cerrar detector y catálogo: mapear formatos oficiales por ejercicio/revisión y posibles variantes por entidad (Inversis, Allfunds, Renta 4, letras referidas por el propietario). Distinguir formato de presentación AEAT de intercambio privado; no asumir equivalencia ni existencia de variantes sin evidencia. Buscar únicamente fuentes públicas o autorizadas, registrar procedencia y condiciones de reutilización; no usar datos reales ni documentación confidencial. No implementar adaptadores hasta verificar especificaciones. Aprobada la investigación, no una arquitectura concreta. Cambio documental, sin pruebas de código.
