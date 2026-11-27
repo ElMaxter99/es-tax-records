@@ -45,3 +45,6 @@ Una vez autorizada la implementación, avanzar sucesivamente por los 16 modelos 
 
 ## Diseño incremental
 Aplicar los principios arquitectónicos aprobados en docs/decisions.md: núcleo independiente, esquemas declarativos versionados, lectores por formato, validaciones reutilizables y regresión obligatoria. No anticipar infraestructura ni iniciar los 22 candidatos futuros sin autorización expresa.
+
+## Compatibilidad y distribución aprobadas
+Node.js: versión mínima LTS mantenida al iniciar desarrollo, concretar y documentar entonces. ESM principal, declaraciones TypeScript incluidas, evitar dependencias innecesarias respetando autorización previa. Compatibilidad con Express obligatoria para aceptación inicial: demostrar mediante ejemplo documentado y pruebas de integración ejecutables en una aplicación Express, incluyendo procesamiento y errores. El núcleo sigue independiente de Express; no confundir independencia con compatibilidad opcional. Navegadores, CommonJS y otros entornos fuera del alcance obligatorio inicial. Preparar paquete local; publicación requiere autorización expresa. Pendiente de implementación y pruebas.
