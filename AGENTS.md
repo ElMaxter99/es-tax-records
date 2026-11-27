@@ -10,3 +10,11 @@ Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualment
 - Trabajar por fases, con pruebas negativas y evidencia reproducible. Informar de decisiones, riesgos, cambios y resultados reales.
 - No publicar en npm, cambiar visibilidad, elegir licencia definitiva ni introducir dependencias sin aprobación.
 - No dar una fase por terminada si faltan fuentes o pruebas. No iniciar automáticamente la siguiente fase.
+
+## Protocolo de continuidad obligatorio para todos los agentes
+
+- Al empezar, leer PROJECT-STATE.md, DEVELOPMENT-LOG.md, README.md, PLANS.md y las decisiones relevantes; contrastar con Git y no asumir que el diario sustituye la evidencia.
+- Registrar acuerdos relevantes del propietario, motivos, alternativas y pendientes. No convertir propuestas en decisiones aprobadas sin autorización explícita.
+- Al cerrar una sesión con cambios materiales, actualizar PROJECT-STATE.md y añadir una entrada a DEVELOPMENT-LOG.md en el mismo conjunto de cambios; actualizar también documentación afectada. Indicar pruebas ejecutadas o no ejecutadas y bloqueos.
+- Mantener AGENTS.md como fuente común; CLAUDE.md es solo un puente. Si otro agente necesita un archivo propio, debe remitir aquí sin duplicar reglas.
+- No depender de memoria privada ni de chats anteriores. No almacenar datos sensibles ni transcripciones completas. Si hay conflicto entre documentos, señalarlo y solicitar resolución antes de actuar.
