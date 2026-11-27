@@ -2,13 +2,13 @@
 
 Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualmente solo está aprobada la planificación; no implementar hasta autorización del propietario.
 
-- TypeScript compilado a JavaScript para Node.js, independiente de frameworks. ESM es una propuesta; la estrategia de documentación de tipos queda pendiente.
+- TypeScript compilado a JavaScript para Node.js, independiente de frameworks. ESM y declaraciones TypeScript incluidas están aprobados.
 - No inventar posiciones, codificaciones, formatos ni reglas fiscales. Cada esquema debe tener fuente oficial verificable y revisión humana.
 - No identificar por longitud o nombre únicamente. No resolver ambigüedad por puntuación, fecha más reciente o primer candidato.
 - Conservar exactitud de importes, ceros iniciales y procedencia; no usar Number para importes decimales arbitrarios.
 - Nunca introducir datos fiscales reales, credenciales ni datos personales en repositorio, fixtures, logs o servicios externos.
 - Trabajar por fases, con pruebas negativas y evidencia reproducible. Informar de decisiones, riesgos, cambios y resultados reales.
-- No publicar en npm, cambiar visibilidad, elegir licencia definitiva ni introducir dependencias sin aprobación.
+- No publicar en npm, cambiar visibilidad, introducir dependencias sin aprobación.
 - No dar una fase por terminada si faltan fuentes o pruebas. No iniciar fases fuera del alcance autorizado.
 
 ## Protocolo de continuidad obligatorio para todos los agentes
@@ -17,7 +17,7 @@ Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualment
 - Registrar acuerdos relevantes del propietario, motivos, alternativas y pendientes. No convertir propuestas en decisiones aprobadas sin autorización explícita.
 - Al cerrar una sesión con cambios materiales, actualizar PROJECT-STATE.md y añadir una entrada a DEVELOPMENT-LOG.md en el mismo conjunto de cambios; actualizar también documentación afectada. Indicar pruebas ejecutadas o no ejecutadas y bloqueos.
 - Mantener AGENTS.md como fuente común; CLAUDE.md es solo un puente. Si otro agente necesita un archivo propio, debe remitir aquí sin duplicar reglas.
-- No depender de memoria privada ni de chats anteriores. No almacenar datos sensibles ni transcripciones completas. Si hay conflicto entre documentos, señalarlo y solicitar resolución antes de actuar.
+- No depender de memoria privada ni de chats anteriores. No almacenar datos sensibles ni transcripciones completas. Resolver contradicciones históricas mediante acuerdos posteriores explícitos; consultar conflictos reales no resueltos.
 
 - Aplicar la decisión aprobada de extensibilidad pragmática en docs/decisions.md: KISS/YAGNI, núcleo agnóstico y esquemas separados; no introducir plugins, DSL ni soporte especulativo. Justificar abstracciones con necesidades reales.
 
@@ -60,3 +60,8 @@ Antes de hacer público el repositorio, auditar archivos e historial accesible, 
 
 ## Licencia aprobada
 MIT para el código original de la biblioteca. Preparar LICENSE y metadatos SPDX MIT con titular y año verificados; respetar por separado licencias de dependencias y condiciones de reutilización de fuentes oficiales, sin relicenciar material de terceros. La decisión de licencia no autoriza cambiar visibilidad ni publicar en npm. Pendiente materializar y verificar los archivos de licencia durante la preparación de distribución.
+
+
+## Arranque de desarrollo por el propietario
+La orden expresa del propietario en una nueva sesión («empieza», «empieza a programar» o equivalente, referida a este plan) activa la ejecución de los 16 modelos aprobados. No hace falta otra confirmación general. Primero completar las cinco tareas de revisión documental de PLANS.md, incluida verificación independiente; después D1–D5 del 187, implementación y pruebas, y continuar por el orden aprobado. Las prohibiciones históricas de código corresponden a la etapa anterior a esa orden. Los acuerdos posteriores aprobados en docs/decisions.md prevalecen sobre propuestas antiguas; resolver contradicciones documentales inequívocas sin consultar, y consultar solo conflictos reales no resueltos. Mantener estado y diario, evidencias y commits. No publicar npm, cambiar visibilidad, añadir dependencias sin aprobación ni iniciar los 22 candidatos o automatización futura. Auditoría previa a apertura pública pendiente; no afirmar que es segura hasta verificarla.
+Preparación de distribución: verificar titular y año de copyright antes de crear LICENSE MIT; no inventarlos. Preparar metadatos SPDX MIT, ESM, tipos, engines, contenido mínimo y paquete local; comprobar nombre npm, instalación desde tarball y ejemplo Express. No publicar. Las decisiones técnicas menores de empaquetado quedan delegadas dentro de los acuerdos.
