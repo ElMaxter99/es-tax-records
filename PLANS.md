@@ -71,3 +71,6 @@ Lectura progresiva, sin cargar el fichero completo ni mantener copias innecesari
 
 ## Escenarios de rendimiento aprobados
 Generar exclusivamente datos sintéticos conformes a los esquemas, con 1.000, 10.000, 100.000 y 1.000.000 de registros. Medir tiempo, pico de memoria y bloqueo del event loop de Node.js; documentar entorno y resultados reproducibles. Son escenarios de prueba, no límites de capacidad ni garantías de rendimiento. No solicitar ficheros reales al propietario. Pendiente de ejecución.
+
+## Compatibilidad y distribución aprobadas
+Node.js: versión mínima LTS mantenida al iniciar desarrollo, concretar y documentar entonces. ESM principal, declaraciones TypeScript incluidas, evitar dependencias innecesarias respetando autorización previa. Compatibilidad con Express obligatoria para aceptación inicial: demostrar mediante ejemplo documentado y pruebas de integración ejecutables en una aplicación Express, incluyendo procesamiento y errores. El núcleo sigue independiente de Express; no confundir independencia con compatibilidad opcional. Navegadores, CommonJS y otros entornos fuera del alcance obligatorio inicial. Preparar paquete local; publicación requiere autorización expresa. Pendiente de implementación y pruebas.
