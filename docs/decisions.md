@@ -10,3 +10,6 @@ Registrar decisiones futuras con contexto, alternativas, decisión, consecuencia
 
 ## 2026-11-27 — Extensibilidad pragmática (aprobada)
 Contexto: varios modelos y ejercicios, futura contribución abierta. Alternativas: motor específico financiero o plataforma universal anticipada. Decisión: núcleo agnóstico del dominio, lectura genérica por posiciones y esquemas separados; aplicar KISS/YAGNI. Implementar solo necesidades demostradas; no anticipar plugins, DSL de validación ni formatos innecesarios. Validar abstracciones progresivamente con 187, 189 y 198; el ejercicio concreto sigue pendiente. Consecuencia: ampliar cuando exista evidencia, sin comprometer exactitud ni detección segura. No autoriza implementación.
+
+## 2026-11-27 — Identificación y resultados parciales (aprobada)
+Admitir autodetección y selección explícita del modelo; validar compatibilidad en ambos casos y no adivinar ante ambigüedad. Permitir recuperar registros válidos e identificar cada registro no procesado con número de línea y diagnóstico; informar totales de procesados y rechazados. Un resultado parcial nunca equivale a éxito completo ni a declaración fiscal válida. Pendiente definir API, modo estricto, errores globales y límites de diagnóstico. No autoriza código.
