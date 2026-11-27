@@ -21,3 +21,6 @@ Consultar DEVELOPMENT-LOG.md y el historial Git; actualizar este archivo al cerr
 
 ## Decisión aprobada en la revisión
 Extensibilidad pragmática: motor agnóstico por posiciones, esquemas separados, alcance inicial financiero; evitar abstracciones especulativas. Secuencia inicial 187, 189, 198. Véase docs/decisions.md. Sigue pendiente la auditoría y autorización de código.
+
+## Identificación y resultados parciales
+Aprobados: autodetección o modelo explícito, verificación de compatibilidad, recuperación de registros válidos y diagnóstico por línea rechazada. Pendiente concretar API y tratamiento de errores globales. Sin autorización de implementación.
