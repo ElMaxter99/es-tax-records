@@ -1,0 +1,19 @@
+# Plan de ejecución
+
+Estado: diseño inicial; ninguna fase de implementación iniciada.
+
+| Fase | Entregable | Criterio de aceptación |
+|---|---|---|
+| 0 | Inventario de fuentes, búsqueda npm/GitHub, decisiones técnicas | Fuentes y revisiones verificadas; propietario aprueba alcance, licencia y runtime |
+| 1 | Contrato de esquema y primer esquema 187 para un ejercicio elegido | Todos los campos trazables al documento oficial; revisión independiente de posiciones y reglas |
+| 2 | Detección y resolución de versiones | Fixtures con/sin cabecera, esquemas incompatibles, desconocidos y colisiones producen resultados esperados |
+| 3 | Lector genérico y validación estructural | Lectura exacta, errores localizados, límites y codificación comprobados |
+| 4 | Generador sintético y validación semántica | Casos válidos y mutaciones reproducibles; comprobaciones entre registros solo cuando documentadas |
+| 5 | Incorporar 189 y 198 | Mismo núcleo; diferencias expresadas en esquemas o extensiones justificadas |
+| 6 | API pública, documentación de uso y rendimiento | Pruebas de integración Node, streaming, tipos y compatibilidad |
+| 7 | Preparación OSS | Auditoría de datos, licencias, dependencias, nombre npm y paquete local; publicación requiere aprobación expresa |
+
+Por fase: leer contexto, proponer cambios y alcance, obtener aprobación, implementar, probar, registrar evidencia, revisar diff y detenerse. No dar por verificada una prueba no ejecutada.
+
+## Primer encargo para Codex
+Realiza un análisis de solo lectura de este repo. Revisa las fuentes de docs/sources, confirma formatos y revisiones del 187, comprueba posibles paquetes existentes y propone decisiones para fase 0. No escribas código ni publiques nada.
