@@ -9,5 +9,4 @@ Pruebas unitarias de campos y esquema, integración de archivo, regresión por r
 No se han ejecutado pruebas: no hay implementación. Objetivos cuantitativos de rendimiento y cobertura pendientes de acordar con benchmarks representativos.
 
 
-## 2026-11-27 — Privacidad y trazabilidad (decisiones aprobadas)
-Procesamiento íntegramente local al entorno de ejecución, sin comunicaciones externas, telemetría ni persistencia automática de entradas o resultados. No incluir valores fiscales sensibles en logs ni diagnósticos. El consumidor controla el uso y almacenamiento posterior de los resultados. Conservar el texto original de cada campo y proporcionar su interpretación normalizada solo cuando el esquema sea inequívoco y la validación correspondiente sea correcta; no adivinar ni corregir silenciosamente. Respetar el modo estricto y el tolerante explícito; la forma exacta de la doble representación queda pendiente. La conservación del original en el resultado no implica persistencia ni exposición en diagnósticos. Solo documentación, sin implementación ni pruebas ejecutadas.
+Ver [decisiones](decisions.md) y [plan](../PLANS.md) para privacidad, CI, escenarios de rendimiento y auditorías obligatorias.

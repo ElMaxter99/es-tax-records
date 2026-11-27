@@ -1,6 +1,6 @@
 # Plan de ejecución
 
-Estado: diseño inicial; ninguna fase de implementación iniciada.
+Estado: desarrollo autorizado el 28-11-2026; revisión documental inicial en curso; ninguna fase de código iniciada.
 
 | Fase | Entregable | Criterio de aceptación |
 |---|---|---|
@@ -26,12 +26,12 @@ Priorizar antes de cerrar detector y catálogo: mapear formatos oficiales por ej
 Primera versión en TypeScript, compilada a JavaScript para Node.js, sin dependencia de Express ni otros frameworks. Núcleo independiente, esquemas declarativos independientes del lenguaje y contrato compatible con JSON. Exactitud decimal obligatoria: representar importes, participaciones, valores liquidativos y porcentajes mediante cadenas decimales exactas en la API, respetando escala y signo del esquema; no usar coma flotante ni redondeos silenciosos para estos valores. Si se requieren operaciones, usar aritmética exacta (por ejemplo, enteros de precisión arbitraria con escala explícita). Pruebas específicas de precisión obligatorias. Rust se aplaza: su coste de compilación, distribución y mantenimiento no se justifica con Node/Express como único entorno de uso manual actual. Reevaluar ante demanda real o límites medidos; una CLI interoperable es una posibilidad futura, no compromiso. No autoriza implementación ni publicación.
 
 ## Revisión documental inicial aprobada — seguimiento único
-- [ ] Inventario: tabla mínima de documento, propósito, decisiones y solapes; permite localizar información sin abrir todos los archivos.
+- [x] Inventario (véase tabla de revisión a continuación): tabla mínima de documento, propósito, decisiones y solapes; permite localizar información sin abrir todos los archivos.
 - [ ] Consolidación: comprobar todas las decisiones aprobadas contra docs/decisions.md; cada una tiene referencia principal y ninguna queda solo en chat.
 - [ ] Coherencia: eliminar contradicciones conocidas, duplicidades y requisitos obsoletos sin perder acuerdos; enlaces a referencias principales.
 - [ ] AGENTS.md: cualquier agente entiende autonomía, límites, prohibiciones y cuándo consultar; sin contradicciones.
 - [ ] Verificación final: revisión independiente usando solo el repositorio; describir alcance, restricciones, valores por defecto y estado correctamente.
-Registrar aquí tareas terminadas, pendientes, bloqueadas y evidencia real de pruebas. Las cinco tareas están aprobadas, no certificadas como completadas. Después, investigar el 187 y preparar tareas de implementación con criterios verificables. No escribir código todavía.
+Registrar aquí tareas terminadas, pendientes, bloqueadas y evidencia real de pruebas. Las cinco tareas están aprobadas, no certificadas como completadas. Después, investigar el 187 y preparar tareas de implementación con criterios verificables. No escribir código antes de superar la revisión y D1–D5.
 
 ## Modelo 187 — preparación documental aprobada, pendiente de ejecución
 Alcance: ejercicios 2020 hasta el más reciente con especificación oficial disponible. Investigar todos, implementar primero el más reciente documentado y después hacia atrás, reutilizando esquemas solo con equivalencia verificada. Completar todo el alcance antes del segundo modelo.
@@ -58,7 +58,7 @@ Solo después de completar los 16 modelos comprometidos. Candidatos: 180 alquile
 Objetivo a corto/medio plazo: completar íntegramente los 16 modelos comprometidos y sus ejercicios acordados, con pruebas y documentación. Los 22 candidatos futuros quedan aprobados como cartera de planificación, no autorizados para comenzar hasta orden expresa del propietario, incluso después de completar los 16. Visión final: cubrir progresivamente el ecosistema de formatos documentados de la AEAT con una biblioteca mantenible y escalable; inventariar y evaluar formatos y límites antes de ampliar, sin prometer cobertura universal no verificada. Reutilizar el ciclo documental, implementación y regresión por modelo; evitar duplicación y cambios arquitectónicos sin aprobación.
 
 ## Puerta de aceptación arquitectónica
-Aplicar los principios aprobados en docs/decisions.md a cada modelo. Antes de avanzar, comprobar reutilización del núcleo, trazabilidad de esquemas, ausencia de duplicación innecesaria y regresión de modelos previos. Mantener revisión documental inicial pendiente; no iniciar código sin autorización.
+Aplicar los principios aprobados en docs/decisions.md a cada modelo. Antes de avanzar, comprobar reutilización del núcleo, trazabilidad de esquemas, ausencia de duplicación innecesaria y regresión de modelos previos. Completar revisión documental inicial y D1–D5 antes de iniciar código.
 
 ## Criterios globales de aceptación aprobados
 - [ ] Alcance: los 16 modelos comprometidos y todos sus ejercicios aplicables desde 2020 hasta el último oficialmente documentado, con matriz de cobertura explícita, fuentes y esquemas trazables.
@@ -100,3 +100,24 @@ MIT para el código original de la biblioteca. Preparar LICENSE y metadatos SPDX
 ## Arranque de desarrollo por el propietario
 La orden expresa del propietario en una nueva sesión («empieza», «empieza a programar» o equivalente, referida a este plan) activa la ejecución de los 16 modelos aprobados. No hace falta otra confirmación general. Primero completar las cinco tareas de revisión documental de PLANS.md, incluida verificación independiente; después D1–D5 del 187, implementación y pruebas, y continuar por el orden aprobado. Las prohibiciones históricas de código corresponden a la etapa anterior a esa orden. Los acuerdos posteriores aprobados en docs/decisions.md prevalecen sobre propuestas antiguas; resolver contradicciones documentales inequívocas sin consultar, y consultar solo conflictos reales no resueltos. Mantener estado y diario, evidencias y commits. No publicar npm, cambiar visibilidad, añadir dependencias sin aprobación ni iniciar los 22 candidatos o automatización futura. Auditoría previa a apertura pública pendiente; no afirmar que es segura hasta verificarla.
 Preparación de distribución: verificar titular y año de copyright antes de crear LICENSE MIT; no inventarlos. Preparar metadatos SPDX MIT, ESM, tipos, engines, contenido mínimo y paquete local; comprobar nombre npm, instalación desde tarball y ejemplo Express. No publicar. Las decisiones técnicas menores de empaquetado quedan delegadas dentro de los acuerdos.
+
+## Evidencia de revisión inicial — 28-11-2026
+
+| Documento | Propósito / referencia principal | Solapes |
+|---|---|---|
+| README | Entrada y enlaces | Decisiones técnicas |
+| AGENTS / CLAUDE | Reglas de ejecución / puente | Decisiones y estado |
+| PLANS | Seguimiento y aceptación | Alcance y decisiones |
+| PROJECT-STATE | Estado actual | Plan |
+| DEVELOPMENT-LOG | Historial de sesiones | Decisiones históricas |
+| docs/decisions | Referencia normativa | Todos los anteriores |
+| docs/requirements | Requisitos | Alcance y rendimiento |
+| docs/architecture | Diseño incremental | Detección y API |
+| docs/detection | Identificación y esquemas | API y decisiones |
+| docs/api | Contrato preliminar | Modos, privacidad |
+| docs/testing | Estrategia de pruebas | Seguridad y rendimiento |
+| docs/models/README | Catálogo | Alcance de plan |
+| docs/sources/README | Inventario y método de fuentes | D1 |
+| CONTRIBUTING | Normas de contribución | Seguridad y licencia |
+
+Inventario contrastado con árbol Git de master. Primera corrección de incoherencias: autorización de arranque, catálogo, ESM, modos, detalle, esquemas externos y memoria de respuesta. Consolidación completa y revisión independiente no certificadas; quedan abiertas. No se han ejecutado pruebas ni verificado fuentes fiscales.

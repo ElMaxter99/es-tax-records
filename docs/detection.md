@@ -13,3 +13,5 @@ Una declaración completa y un extracto de detalles no son equivalentes. El perf
 
 ## Metadatos de esquema
 Identificador estable, modelo, ejercicio(s), revisión, vigencia, fuente URL/fecha/hash/página, transporte, encoding y unidad de posición, tipos de registro, longitudes, discriminadores, campos (inicio/fin inclusivos según fuente, tipo, escala, signo, relleno, catálogo, obligatoriedad), reglas interregistro y estado de revisión. Validar solapamientos, huecos, límites, referencias y unicidad de IDs. Diferenciar desconocido, vacío, cero y no aplicable. Usar precisión exacta y preservar identificadores como cadenas.
+
+Los esquemas externos aportados por consumidores requieren validación estructural y procedencia diferenciada; no certifican exactitud fiscal. Ver [decisiones](decisions.md).
