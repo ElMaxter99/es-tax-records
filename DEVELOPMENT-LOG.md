@@ -11,3 +11,6 @@ Fecha, objetivo, decisiones (estado y motivo), archivos modificados, fuentes y v
 
 ## 2026-11-27 — Revisión de alcance y sobreingeniería
 El propietario aprueba diseñar para extender e implementar solo necesidades reales (KISS/YAGNI). Se registra en docs/decisions.md, AGENTS.md y PROJECT-STATE.md. No se modifica código ni se ejecutan pruebas; cambio exclusivamente documental. Próximo paso: continuar revisión de requisitos y arquitectura con el propietario.
+
+## 2026-11-27 — Revisión de detección y errores
+El propietario aprueba autodetección y modelo explícito, así como informar qué líneas no se procesaron y recuperar las válidas. Se actualizan decisiones, instrucciones y estado. Solo documentación; sin pruebas de código. Pendiente definir errores globales y contrato de salida.
