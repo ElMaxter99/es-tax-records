@@ -63,3 +63,6 @@ Núcleo común independiente de modelos fiscales; esquemas declarativos versiona
 
 ## Aceptación global aprobada
 Los tres bloques de aceptación de PLANS.md (alcance, calidad y operatividad) son obligatorios para declarar completa la biblioteca en su alcance comprometido. No incluyen los 22 candidatos futuros.
+
+## Rendimiento provisional aprobado
+Lectura progresiva, sin cargar el fichero completo ni mantener copias innecesarias. Objetivo: memoria auxiliar del lector aproximadamente constante respecto al número de registros, con excepciones justificadas para validaciones globales; la API inicial devuelve resultados completos, cuya memoria sí crece con los registros y diagnósticos acumulados. Medir ambas magnitudes por separado con fixtures sintéticos crecientes, además de tiempo y bloqueo del event loop. No fijar umbrales numéricos hasta disponer de mediciones y volúmenes representativos. Pendiente de implementación y verificación.
