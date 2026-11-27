@@ -75,3 +75,6 @@ Node.js: versión mínima LTS mantenida al iniciar desarrollo, concretar y docum
 
 ## Base de API pública aprobada
 Función asíncrona independiente de Express que recibe un stream de entrada y admite identificador de formato opcional (detección automática por defecto, según acuerdo previo). Devuelve resultado completo compatible con JSON con estado, datos, errores, advertencias y estadísticas. Preservar modos estricto/tolerante y normal/debug independientes, exactitud decimal, privacidad y validaciones globales. Nombres, tipos y estructura definitiva pendientes del contrato documental D3; verificar integración Express. No autoriza implementación todavía.
+
+## Gestión de errores de API aprobada
+Errores fiscales o de formato de entrada: resultado estructurado con reglas incumplidas; advertencias separadas según reglas oficiales. Fallos técnicos (lectura, interrupción del stream, configuración incorrecta): excepciones tipadas (rechazo de la promesa). No cerrar el proceso Node.js, no registrar automáticamente datos sensibles ni imponer códigos HTTP; la aplicación Express decide la respuesta. Documentar y probar ambos caminos, preservando modos y privacidad acordados. Pendiente de implementación y verificación.
