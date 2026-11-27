@@ -1,8 +1,8 @@
 # Registro de decisiones
 
-Confirmado por conversación: un solo repo es-tax-records, privado durante PoC, futura intención OSS/npm, JavaScript para Node, no implementar en esta etapa, evitar confusiones de identificación, no usar ficheros reales iniciales.
+Confirmado por conversación: un solo repo es-tax-records, privado durante PoC, futura intención OSS/npm, TypeScript para Node, no implementar en esta etapa, evitar confusiones de identificación, no usar ficheros reales iniciales.
 
-Propuestas pendientes de aprobación: ESM, JSDoc, Node LTS mínimo, licencia MIT o Apache-2.0, idioma de documentación (español inicial, inglés para publicación), cero dependencias cuando sea razonable, catálogo JSON declarativo, política SemVer para API y revisiones de catálogo, streaming, primer ejercicio concreto del 187 y orden 189/198.
+Propuestas pendientes de aprobación: ESM, estrategia de documentación de tipos, Node LTS mínimo, licencia MIT o Apache-2.0, idioma de documentación (español inicial, inglés para publicación), cero dependencias cuando sea razonable, catálogo JSON declarativo, política SemVer para API y revisiones de catálogo, streaming, primer ejercicio concreto del 187 y orden 189/198.
 
 Pendientes de investigación: disponibilidad exacta npm y nombres/marcas; proyectos similares y licencias; diseños exactos y encoding por ejercicio; reglas de extractos bancarios; reutilización de fuentes oficiales. No afirmar unicidad del proyecto ni disponibilidad del nombre.
 
@@ -22,3 +22,7 @@ El propietario aprueba permitir que consumidores carguen definiciones propias si
 
 ## 2026-11-27 — Política de errores (decisión aprobada)
 Modo estricto por defecto: cualquier registro inválido invalida el fichero completo; no entregar registros como resultado válido, sí diagnósticos. Modo tolerante únicamente por activación explícita: devolver registros válidos y rechazados identificados con diagnósticos y estado parcial inequívoco. En ambos modos, formato desconocido o ambiguo y errores globales impiden procesar. Esta decisión concreta la recuperación parcial aprobada anteriormente. Contrato API pendiente; solo documentación, sin implementación.
+
+
+## 2026-11-27 — Lenguaje y precisión fiscal (decisión aprobada)
+Primera versión en TypeScript, compilada a JavaScript para Node.js, sin dependencia de Express ni otros frameworks. Núcleo independiente, esquemas declarativos independientes del lenguaje y contrato compatible con JSON. Exactitud decimal obligatoria: representar importes, participaciones, valores liquidativos y porcentajes mediante cadenas decimales exactas en la API, respetando escala y signo del esquema; no usar coma flotante ni redondeos silenciosos para estos valores. Si se requieren operaciones, usar aritmética exacta (por ejemplo, enteros de precisión arbitraria con escala explícita). Pruebas específicas de precisión obligatorias. Rust se aplaza: su coste de compilación, distribución y mantenimiento no se justifica con Node/Express como único entorno de uso manual actual. Reevaluar ante demanda real o límites medidos; una CLI interoperable es una posibilidad futura, no compromiso. No autoriza implementación ni publicación.
