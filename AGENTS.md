@@ -20,3 +20,5 @@ Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualment
 - No depender de memoria privada ni de chats anteriores. No almacenar datos sensibles ni transcripciones completas. Si hay conflicto entre documentos, señalarlo y solicitar resolución antes de actuar.
 
 - Aplicar la decisión aprobada de extensibilidad pragmática en docs/decisions.md: KISS/YAGNI, núcleo agnóstico y esquemas separados; no introducir plugins, DSL ni soporte especulativo. Justificar abstracciones con necesidades reales.
+
+- Respetar la decisión de identificación explícita o automática y resultados parciales trazables (docs/decisions.md). Nunca ocultar registros rechazados ni presentar resultados parciales como completos.
