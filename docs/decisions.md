@@ -2,7 +2,7 @@
 
 Confirmado por conversación: un solo repo es-tax-records, privado durante PoC, futura intención OSS/npm, TypeScript para Node, no implementar en esta etapa, evitar confusiones de identificación, no usar ficheros reales iniciales.
 
-Propuestas pendientes de aprobación: ESM, estrategia de documentación de tipos, Node LTS mínimo, licencia MIT o Apache-2.0, idioma de documentación (español inicial, inglés para publicación), cero dependencias cuando sea razonable, catálogo JSON declarativo, política SemVer para API y revisiones de catálogo, primer ejercicio concreto del 187 y orden 189/198.
+Las propuestas iniciales sobre ESM, Node LTS, licencia, idioma, versionado y alcance quedan sustituidas por los acuerdos aprobados posteriores. Los detalles internos de API y empaquetado se concretarán durante ejecución.
 
 Pendientes de investigación: disponibilidad exacta npm y nombres/marcas; proyectos similares y licencias; diseños exactos y encoding por ejercicio; reglas de extractos bancarios; reutilización de fuentes oficiales. No afirmar unicidad del proyecto ni disponibilidad del nombre.
 
@@ -93,3 +93,8 @@ Antes de hacer público el repositorio, auditar archivos e historial accesible, 
 
 ## Licencia aprobada
 MIT para el código original de la biblioteca. Preparar LICENSE y metadatos SPDX MIT con titular y año verificados; respetar por separado licencias de dependencias y condiciones de reutilización de fuentes oficiales, sin relicenciar material de terceros. La decisión de licencia no autoriza cambiar visibilidad ni publicar en npm. Pendiente materializar y verificar los archivos de licencia durante la preparación de distribución.
+
+
+## Arranque de desarrollo por el propietario
+La orden expresa del propietario en una nueva sesión («empieza», «empieza a programar» o equivalente, referida a este plan) activa la ejecución de los 16 modelos aprobados. No hace falta otra confirmación general. Primero completar las cinco tareas de revisión documental de PLANS.md, incluida verificación independiente; después D1–D5 del 187, implementación y pruebas, y continuar por el orden aprobado. Las prohibiciones históricas de código corresponden a la etapa anterior a esa orden. Los acuerdos posteriores aprobados en docs/decisions.md prevalecen sobre propuestas antiguas; resolver contradicciones documentales inequívocas sin consultar, y consultar solo conflictos reales no resueltos. Mantener estado y diario, evidencias y commits. No publicar npm, cambiar visibilidad, añadir dependencias sin aprobación ni iniciar los 22 candidatos o automatización futura. Auditoría previa a apertura pública pendiente; no afirmar que es segura hasta verificarla.
+Preparación de distribución: verificar titular y año de copyright antes de crear LICENSE MIT; no inventarlos. Preparar metadatos SPDX MIT, ESM, tipos, engines, contenido mínimo y paquete local; comprobar nombre npm, instalación desde tarball y ejemplo Express. No publicar. Las decisiones técnicas menores de empaquetado quedan delegadas dentro de los acuerdos.
