@@ -9,7 +9,7 @@ Leer README.md, PLANS.md y los documentos relevantes antes de actuar. Actualment
 - Nunca introducir datos fiscales reales, credenciales ni datos personales en repositorio, fixtures, logs o servicios externos.
 - Trabajar por fases, con pruebas negativas y evidencia reproducible. Informar de decisiones, riesgos, cambios y resultados reales.
 - No publicar en npm, cambiar visibilidad, elegir licencia definitiva ni introducir dependencias sin aprobación.
-- No dar una fase por terminada si faltan fuentes o pruebas. No iniciar automáticamente la siguiente fase.
+- No dar una fase por terminada si faltan fuentes o pruebas. No iniciar fases fuera del alcance autorizado.
 
 ## Protocolo de continuidad obligatorio para todos los agentes
 
@@ -36,3 +36,6 @@ Primera versión en TypeScript, compilada a JavaScript para Node.js, sin depende
 
 ## 2026-11-27 — Privacidad y trazabilidad (decisiones aprobadas)
 Procesamiento íntegramente local al entorno de ejecución, sin comunicaciones externas, telemetría ni persistencia automática de entradas o resultados. No incluir valores fiscales sensibles en logs ni diagnósticos. El consumidor controla el uso y almacenamiento posterior de los resultados. Conservar el texto original de cada campo y proporcionar su interpretación normalizada solo cuando el esquema sea inequívoco y la validación correspondiente sea correcta; no adivinar ni corregir silenciosamente. Respetar el modo estricto y el tolerante explícito; la forma exacta de la doble representación queda pendiente. La conservación del original en el resultado no implica persistencia ni exposición en diagnósticos. Solo documentación, sin implementación ni pruebas ejecutadas.
+
+## Acuerdos vigentes posteriores
+Leer [decisiones aprobadas](docs/decisions.md) y [plan único](PLANS.md). Estas instrucciones son neutrales al proveedor. Autonomía para decisiones internas dentro del alcance autorizado; consultar ambigüedades fiscales, cambios de acuerdos o requisitos inviables. No dar por terminado sin evidencia y documentación. Estricto y detalle normal por defecto; debug no cambia resultados, solo añade trazabilidad, sin logs sensibles. Validar campo, registro y fichero; nunca declarar válido un fichero con fallo global obligatorio. Lectura progresiva interna, respuesta completa inicial. No inventar reglas ni perder precisión. Completar 187 antes de un segundo formato. Revisión documental aprobada; código aún no autorizado.
