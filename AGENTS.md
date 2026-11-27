@@ -39,3 +39,6 @@ Procesamiento íntegramente local al entorno de ejecución, sin comunicaciones e
 
 ## Acuerdos vigentes posteriores
 Leer [decisiones aprobadas](docs/decisions.md) y [plan único](PLANS.md). Estas instrucciones son neutrales al proveedor. Autonomía para decisiones internas dentro del alcance autorizado; consultar ambigüedades fiscales, cambios de acuerdos o requisitos inviables. No dar por terminado sin evidencia y documentación. Estricto y detalle normal por defecto; debug no cambia resultados, solo añade trazabilidad, sin logs sensibles. Validar campo, registro y fichero; nunca declarar válido un fichero con fallo global obligatorio. Lectura progresiva interna, respuesta completa inicial. No inventar reglas ni perder precisión. Completar 187 antes de un segundo formato. Revisión documental aprobada; código aún no autorizado.
+
+## Autonomía de ejecución aprobada
+Una vez autorizada la implementación, avanzar sucesivamente por los 16 modelos aprobados sin pedir autorización por modelo, tras superar pruebas, actualizar documentación y resolver dudas fiscales del anterior. Detenerse ante ambigüedad fiscal, cambio de arquitectura o impedimento para cumplir requisitos. Mantener las restricciones de privacidad, publicación y alcance ya aprobadas.
