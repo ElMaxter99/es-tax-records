@@ -7,3 +7,6 @@ Propuestas pendientes de aprobación: ESM, JSDoc, Node LTS mínimo, licencia MIT
 Pendientes de investigación: disponibilidad exacta npm y nombres/marcas; proyectos similares y licencias; diseños exactos y encoding por ejercicio; reglas de extractos bancarios; reutilización de fuentes oficiales. No afirmar unicidad del proyecto ni disponibilidad del nombre.
 
 Registrar decisiones futuras con contexto, alternativas, decisión, consecuencias, fecha y estado. Mantener el repo privado y no publicar hasta autorización.
+
+## 2026-11-27 — Extensibilidad pragmática (aprobada)
+Contexto: varios modelos y ejercicios, futura contribución abierta. Alternativas: motor específico financiero o plataforma universal anticipada. Decisión: núcleo agnóstico del dominio, lectura genérica por posiciones y esquemas separados; aplicar KISS/YAGNI. Implementar solo necesidades demostradas; no anticipar plugins, DSL de validación ni formatos innecesarios. Validar abstracciones progresivamente con 187, 189 y 198; el ejercicio concreto sigue pendiente. Consecuencia: ampliar cuando exista evidencia, sin comprometer exactitud ni detección segura. No autoriza implementación.
