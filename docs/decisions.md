@@ -54,3 +54,6 @@ Los 16 modelos abarcarán desde el ejercicio 2020 (o su primer ejercicio aplicab
 
 ## Autonomía de ejecución aprobada
 Una vez autorizada la implementación, avanzar sucesivamente por los 16 modelos aprobados sin pedir autorización por modelo, tras superar pruebas, actualizar documentación y resolver dudas fiscales del anterior. Detenerse ante ambigüedad fiscal, cambio de arquitectura o impedimento para cumplir requisitos. Mantener las restricciones de privacidad, publicación y alcance ya aprobadas.
+
+## Visión y límites de ampliación aprobados
+Objetivo a corto/medio plazo: completar íntegramente los 16 modelos comprometidos y sus ejercicios acordados, con pruebas y documentación. Los 22 candidatos futuros quedan aprobados como cartera de planificación, no autorizados para comenzar hasta orden expresa del propietario, incluso después de completar los 16. Visión final: cubrir progresivamente el ecosistema de formatos documentados de la AEAT con una biblioteca mantenible y escalable; inventariar y evaluar formatos y límites antes de ampliar, sin prometer cobertura universal no verificada. Reutilizar el ciclo documental, implementación y regresión por modelo; evitar duplicación y cambios arquitectónicos sin aprobación.
