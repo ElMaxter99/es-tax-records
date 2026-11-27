@@ -54,3 +54,6 @@ Código y API en inglés; documentación de usuario bilingüe español/inglés e
 
 ## Integración continua aprobada
 GitHub Actions para comprobación de tipos, compilación, pruebas unitarias, integración Express y regresión fiscal en pushes y pull requests. Corregir fallos antes de cerrar tareas o avanzar de modelo. Pruebas de rendimiento costosas en ejecuciones específicas. Usar datos sintéticos y permisos mínimos. El propietario manifiesta intención de hacer público el repositorio personalmente; no cambiar visibilidad ni publicar paquetes por este acuerdo. Antes de abrirlo, revisar secretos, datos sensibles, historial y derechos de reutilización. Pendiente de implementación y verificación.
+
+## Auditorías de seguridad obligatorias aprobadas
+Antes de hacer público el repositorio, auditar archivos e historial accesible, credenciales, datos fiscales/personales y derechos de redistribución; resolver hallazgos antes de apertura. Antes de aceptar la biblioteca, auditar seguridad de entradas, consumo de recursos, dependencias, privacidad, logs y comunicaciones externas; documentar evidencia y resolver hallazgos bloqueantes. Ambas auditorías pendientes; no cambiar visibilidad ni publicar por este acuerdo.
