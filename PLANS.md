@@ -68,3 +68,6 @@ La aceptación global exige cumplir los tres bloques; los 22 candidatos futuros 
 
 ## Rendimiento provisional aprobado
 Lectura progresiva, sin cargar el fichero completo ni mantener copias innecesarias. Objetivo: memoria auxiliar del lector aproximadamente constante respecto al número de registros, con excepciones justificadas para validaciones globales; la API inicial devuelve resultados completos, cuya memoria sí crece con los registros y diagnósticos acumulados. Medir ambas magnitudes por separado con fixtures sintéticos crecientes, además de tiempo y bloqueo del event loop. No fijar umbrales numéricos hasta disponer de mediciones y volúmenes representativos. Pendiente de implementación y verificación.
+
+## Escenarios de rendimiento aprobados
+Generar exclusivamente datos sintéticos conformes a los esquemas, con 1.000, 10.000, 100.000 y 1.000.000 de registros. Medir tiempo, pico de memoria y bloqueo del event loop de Node.js; documentar entorno y resultados reproducibles. Son escenarios de prueba, no límites de capacidad ni garantías de rendimiento. No solicitar ficheros reales al propietario. Pendiente de ejecución.
