@@ -45,3 +45,6 @@ Procesamiento íntegramente local al entorno de ejecución, sin comunicaciones e
 
 ## 2026-11-27 — Alcance histórico del 187 y preparación (aprobado)
 Soportar desde ejercicio 2020 hasta el más reciente oficialmente documentado; investigar diferencias, empezar por el más reciente y añadir anteriores con regresión, completar 187 antes de otro modelo. Conservar copias de fuentes oficiales cuando sus condiciones de reutilización lo permitan, siempre con procedencia y fecha de consulta. Cinco tareas documentales aprobadas en PLANS.md; ninguna ejecutada todavía.
+
+## 2026-11-27 — Ampliación aprobada
+Los 15 modelos adicionales enumerados en PLANS.md se desarrollarán inmediatamente después de completar el 187, no como objetivo remoto. Alcance total: 16 modelos. Aplicar las cinco tareas documentales por modelo y verificar fuentes y ejercicios. Sin autorización de código todavía.
