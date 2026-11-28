@@ -2,7 +2,7 @@
 
 Leer PROJECT-STATE.md, DEVELOPMENT-LOG.md, README.md, PLANS.md y docs/decisions.md antes de actuar; contrastar con Git. Desarrollo autorizado por el propietario el 28-11-2026. Seguir las puertas de aceptación del plan: revisión documental e independiente, D1–D5 del 187, implementación y pruebas, después los restantes 15 modelos en orden. Los 22 candidatos futuros no están autorizados.
 
-- TypeScript para Node.js, ESM y declaraciones; núcleo independiente de Express, cuya integración debe probarse. KISS/YAGNI; esquemas declarativos versionados y externos validados, sin plugins especulativos.
+- TypeScript para Node.js 22 o superior (mínimo inicial), ESM y declaraciones; núcleo independiente de Express, cuya integración debe probarse. KISS/YAGNI; esquemas declarativos versionados y externos validados, sin plugins especulativos.
 - No inventar posiciones, codificaciones ni reglas fiscales: fuente oficial verificable y revisión humana. No identificar por longitud o nombre únicamente ni elegir por puntuación, fecha o primer candidato. Selección explícita también exige compatibilidad.
 - Estricto y detalle normal por defecto; tolerante explícito con rechazos identificados y estado parcial; debug añade originales y trazabilidad sin cambiar resultados. Ambigüedad y fallos globales impiden éxito; ver decisiones para recuperación segura ante fallos globales.
 - Preservar precisión decimal como cadenas, ceros iniciales y procedencia. Lectura progresiva interna, respuesta completa; validar campo, registro y fichero.
