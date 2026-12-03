@@ -11,3 +11,5 @@ Fuentes localizadas el 27-11-2026:
 Por cada modelo/ejercicio localizar diseño exacto, orden y modificaciones, validar vigencia y guardar URL, fecha de consulta, versión, hash SHA-256, páginas y responsable de revisión. Contrastar posiciones con el original, especialmente tablas PDF. Registrar discrepancias y detener implementación si no se resuelven. No inferir codificación ni reglas de otro ejercicio.
 
 No se han descargado ni auditado íntegramente los diseños; no hay esquemas verificados todavía. Evitar redistribuir archivos de terceros hasta comprobar condiciones de reutilización. Enlazar fuentes oficiales; distinguir licencia del código de la documentación externa.
+
+Reconocimiento preliminar posterior: [fuentes 187](../models/187-sources.md). La auditoría integral y los hashes siguen pendientes.
